@@ -4,13 +4,12 @@ An end-to-end data engineering tool that ingests raw datasets, runs them through
 a real ETL pipeline, validates data quality against 10 automated checks, stores
 clean data + metrics in PostgreSQL, and uses an LLM (Gemini) to explain data
 quality issues in plain English — built as an internal enterprise tool, not a tutorial clone.
-<img width="1380" height="653" alt="Screenshot 2026-07-05 162746" src="https://github.com/user-attachments/assets/d86465ae-edd4-4717-8383-9f79492bb804" />
-<img width="1397" height="783" alt="Screenshot 2026-07-05 162600" src="https://github.com/user-attachments/assets/34183002-9570-425b-bcd2-24f8cca247a5" />
 <img width="1892" height="893" alt="Screenshot 2026-07-05 163127" src="https://github.com/user-attachments/assets/8560aa34-ed32-4972-a32f-b129d8518269" />
 <img width="827" height="328" alt="Screenshot 2026-07-05 163113" src="https://github.com/user-attachments/assets/c8c06793-d13b-4644-bfb6-74131d449399" />
 <img width="1918" height="832" alt="Screenshot 2026-07-05 163034" src="https://github.com/user-attachments/assets/54d7ae72-1970-480f-805a-3ca0a01ffc02" />
 <img width="1896" height="892" alt="Screenshot 2026-07-05 163015" src="https://github.com/user-attachments/assets/71e0c676-30f4-4190-beed-25a7aa7e22b6" />
-
+<img width="1397" height="783" alt="Screenshot 2026-07-05 162600" src="https://github.com/user-attachments/assets/34183002-9570-425b-bcd2-24f8cca247a5" />
+<img width="1380" height="653" alt="Screenshot 2026-07-05 162746" src="https://github.com/user-attachments/assets/d86465ae-edd4-4717-8383-9f79492bb804" />
 ## Why this project
 
 Built to demonstrate the actual day-to-day skill set of a Data Engineer intern:
