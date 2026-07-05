@@ -1,0 +1,11 @@
+Customer ID,Full Name , Email Address,Phone Number,Age,Signup Date,Country,Purchase Amount
+1,John Smith,john.smith@email.com,+1-202-555-0173,29,2024-01-15,USA,120.50
+2,jane doe ,jane.doe@email.com,202-555-0198,34,2024-02-10,usa,89.99
+3,Bob Lee,bob.lee@@email.com,555-0110,-5,2024-03-05,USA,45.00
+4,Alice Wong,alice.wong@email.com,+1 202 555 0122,41,15/04/2024,Canada,230.75
+5,John Smith,john.smith@email.com,+1-202-555-0173,29,2024-01-15,USA,120.50
+6,,mike@email.com,202-555-0111,150,2024-05-20,USA,
+7,Sara Connor,sara.connor@email,not-a-phone,27,2024-06-01,UK,999999.99
+8,Tom Hardy,tom.hardy@email.com,+44 20 7946 0958,38,2027-01-01,UK,75.20
+9, Priya Sharma,priya.sharma@email.com,+91 98765 43210,31,2024-07-19,India,150.00
+10,Carlos Ruiz,carlos.ruiz@email.com,,45,2024-08-02,mexico,60.00
